@@ -1,0 +1,20 @@
+package PredefinedFunctionalInterface;
+
+import java.util.function.Predicate;
+
+public class PredicateEx {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		//age>21 years
+		Predicate<Integer> agecheck = age -> age>21;
+		
+		System.out.println(agecheck.test(25));
+		if(ageCheck.test(32)) {
+			System.out.println("elogible");
+		}
+
+	}
+
+}

@@ -1,0 +1,37 @@
+package Optional;
+
+import java.util.Optional;
+
+public class OptionalOrElseMethods {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		Optional<String> nameContainer=getName();
+		//or()
+		//If value is Presented, returns same Optional Object
+		//If value is not presented, then Supplier Functionality will produce another Optional with value
+		
+		nameContainer.or(()->{
+			return Optional.of("Optional value");
+		}).get();
+	}
+	
+	public static Optional<String> getName(){
+		String name= "deepa";
+		Optional<String> value =null;
+		//Optional.ofNullable(value) creates an Optional that may contain a non-null value or be empty if the value is null.
+		//Optional.empty() always creates an explicitly empty Optional with no value inside.
+
+		if(name == null) {
+			value=Optional.empty();
+//			 value = Optional.ofNullable(name);
+
+		}
+		else {
+			value=Optional.of(name);
+		}
+		return value;
+	}
+
+}

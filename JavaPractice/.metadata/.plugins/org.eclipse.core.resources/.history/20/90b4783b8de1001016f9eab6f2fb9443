@@ -1,0 +1,16 @@
+package Optional;
+
+import java.util.Optional;
+
+public class OptionalMapvsflatMapMethod {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		Optional<String> nameContainer =Optional.of("Deepa");
+		//upper case of value
+		String result=nameContainer.map(val-> val.toUpperCase()).get();
+		System.out.println(result);
+	}
+
+}

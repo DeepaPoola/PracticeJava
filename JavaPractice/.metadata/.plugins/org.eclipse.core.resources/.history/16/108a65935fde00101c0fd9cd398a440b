@@ -1,0 +1,22 @@
+package MethodRefernces;
+
+public class StaticMethodRefEx {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		//static method refernece - className::methodname
+		EmployeeValidation validEmployee= Employee::validateEmpDetails;
+		
+		//validationg employee Details
+		Employee emp1=new Employee();
+		
+		System.out.println(validEmployee.isValidEmployee(emp1));
+		
+		Employee emp2 = new Employee();
+		emp2.setId(1);
+		emp2.setName("deepa");
+		System.out.println(validEmployee.isValidEmployee(emp2));
+	}
+
+}

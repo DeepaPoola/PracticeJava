@@ -1,0 +1,26 @@
+package Optional;
+
+import java.util.Optional;
+
+public class OptionalIfPresentOrElseDemo {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		//ifPresent() - value present gives value otherwise not return value or not getting error
+		Optional<String> nameContainer= getName();
+		nameContainer.ifPresent(value->System.out.println(value.toUpperCase()));
+
+	}
+
+	public static Optional<String> getName(){
+		String name= "deepa";
+		Optional<String> value =null;
+		if(name == null) {
+			value=Optional.empty();
+		}
+		else {
+			value=Optional.of(name);
+		}
+		return value;
+	}
+}

@@ -1,0 +1,15 @@
+package MethodRefernces;
+
+public class MethodRef {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		ConvertUpperCaseMethodRef upper=(value)->{
+			
+			return value.toUpperCase();
+		};
+		System.out.println(upper.convertToUpperCase("Method Reference"));
+	}
+
+}

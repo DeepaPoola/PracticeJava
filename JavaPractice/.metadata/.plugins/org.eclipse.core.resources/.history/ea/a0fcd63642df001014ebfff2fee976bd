@@ -1,0 +1,12 @@
+package PredefinedFunctionalInterface;
+
+public class SupplierEx {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		//Supplier - taking nothing but return result
+
+	}
+
+}

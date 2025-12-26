@@ -1,0 +1,17 @@
+package Optional;
+
+public class UpperCaseValues {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		String name= getName();
+		name=name.toUpperCase();
+		
+		System.out.println(name);
+
+	}
+	public static String getName() {
+		return null;
+	}
+
+}

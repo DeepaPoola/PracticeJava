@@ -1,0 +1,39 @@
+package MultiThreading;
+
+public class ThreadLifeCycle {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+        Thread t1=new Thread(()->{
+        	try {
+        		System.out.println("t1 thread start");
+        		Thread.sleep(3000);
+        		System.out.println("t1 thread finished");
+        		
+        	}
+        	catch(InterruptedException e)
+        	{
+        		Thread.currentThread().interrupt();
+        		System.out.println("thread interrupted, current state: "+Thread.currentThread().getState());
+        	}
+        	
+        });
+        Thread t2=new Thread(()->{
+        	try {
+        		System.out.println("t2 thread start");
+        		Thread.sleep(4000);
+        		System.out.println("t2 thread finished");
+        		
+        	}
+        	catch(InterruptedException e)
+        	{
+        		Thread.currentThread().interrupt();
+        		System.out.println("thread interrupted, current state: "+Thread.currentThread().getState());
+        	}
+        	});
+        t1.start();
+    
+        t2.start();
+	}
+
+}

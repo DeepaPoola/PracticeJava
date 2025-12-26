@@ -1,0 +1,16 @@
+package java8StreamAPI;
+
+public class Example1 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		//Stream aPi-  wrapper on data source
+		//It is not a data structure, it will take data structure as an input to perform operations
+		//Stream will not disturb actual data source object
+		//Operations of stream will not impact the data source
+		
+		//stream Initialization
+
+	}
+
+}

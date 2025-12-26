@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;Interface.InterfaceOne&apos; to &apos;InterfaceExtends&apos;&#x0D;&#x0A;- Original project: &apos;PracticeJava&apos;&#x0D;&#x0A;- Original element: &apos;Interface.InterfaceOne&apos;&#x0D;&#x0A;- Renamed element: &apos;Interface.InterfaceExtends&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;InterfaceOne&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;Interface{InterfaceOne.java[InterfaceOne" matchStrategy="1" name="InterfaceExtends" qualified="false" references="true" similarDeclarations="false" stamp="1761474121365" textual="false" version="1.0"/>
+</session>

@@ -1,0 +1,18 @@
+package java8;
+
+@FunctionalInterface
+interface FunctionalInter{
+	void display();
+}
+
+public class FunctionalInterfaceEx {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		FunctionalInter inter=()->System.out.println("This is Functional Interface");
+		inter.display();
+		
+
+	}
+
+}

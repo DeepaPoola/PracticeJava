@@ -1,0 +1,6 @@
+package MethodRefernces;
+
+public interface Employee {
+
+	void salary(int a);
+}

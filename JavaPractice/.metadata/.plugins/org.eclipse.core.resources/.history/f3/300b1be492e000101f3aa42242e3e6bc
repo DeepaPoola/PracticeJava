@@ -1,0 +1,22 @@
+package Optional;
+
+import java.util.Optional;
+
+public class UpperCaseValues {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+	Optional<String> name= getName();
+		if(name.isPresent()) {
+			name.get();
+		}
+		
+		System.out.println(name);
+
+	}
+	public static Optional<String> getName() {
+		Optional<String> value= Optional.of("Deepa");
+		return value;
+	}
+
+}
